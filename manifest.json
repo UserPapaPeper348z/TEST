@@ -1,0 +1,15 @@
+{
+  "Group": "BlockShield",
+  "Name": "BlockShield Anticheat",
+  "Version": "2.8.1",
+  "Description": "A comprehensive server-side anticheat for Hytale featuring anti-teleport, anti-speedhack, anti-reach, anti-health manipulation, anti-creative abuse, and more.",
+  "Authors": [
+    {
+      "Name": "BlockShield Team"
+    }
+  ],
+  "ServerVersion": "*",
+  "DisabledByDefault": false,
+  "Main": "com.blockshield.BlockShieldPlugin",
+  "IncludesAssetPack": false
+}
